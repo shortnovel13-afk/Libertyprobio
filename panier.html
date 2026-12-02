@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr" data-title-fr="Mon panier — LIBERTY PRO-BIO" data-title-en="My cart — LIBERTY PRO-BIO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mon panier — LIBERTY PRO-BIO</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f4d36">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="panier" data-lang="fr">
+<div id="hdr"></div>
+<section><div class="wrap" style="max-width:720px">
+  <h1><span class="fr">Mon panier</span><span class="en">My cart</span></h1>
+  <div id="emptyBox" class="empty" hidden></div>
+  <div id="cartBox">
+    <div class="card"><div class="pad" id="items"></div></div>
+    <div class="tot" id="total"></div>
+    <form class="form" id="orderForm">
+      <h3><span class="fr">Réception de la commande</span><span class="en">Receiving your order</span></h3>
+      <div class="radio">
+        <label><input type="radio" name="mode" value="delivery" checked><span>🚚 <span class="fr">Livraison</span><span class="en">Delivery</span></span></label>
+        <label><input type="radio" name="mode" value="pickup"><span>🏪 <span class="fr">Retrait sur place</span><span class="en">Pick-up</span></span></label>
+      </div>
+      <div class="f2">
+        <div><label><span class="fr">Nom</span><span class="en">Name</span></label><input name="cname" required autocomplete="name"></div>
+        <div><label><span class="fr">Téléphone</span><span class="en">Phone</span></label><input name="phone" type="tel" required autocomplete="tel"></div>
+      </div>
+      <div id="addrBox"><label><span class="fr">Zone de livraison</span><span class="en">Delivery zone</span></label><select name="zone"></select>
+      <label><span class="fr">Adresse de livraison</span><span class="en">Delivery address</span></label><input name="addr" autocomplete="street-address"></div>
+      <label><span class="fr">Remarques (facultatif)</span><span class="en">Notes (optional)</span></label><textarea name="note"></textarea>
+      <p class="note small"><span class="fr">Le bouton ouvre WhatsApp avec votre commande prérédigée. Vous devez appuyer sur « Envoyer » dans WhatsApp : la commande n'est confirmée qu'après réponse de l'entreprise.</span><span class="en">The button opens WhatsApp with your order pre-written. You must press “Send” in WhatsApp: the order is only confirmed once the company replies.</span></p>
+      <button class="btn wa" type="submit" style="width:100%">💬 <span class="fr">Envoyer ma commande sur WhatsApp</span><span class="en">Send my order on WhatsApp</span></button>
+    </form>
+  </div>
+</div></section>
+<div id="ftr"></div>
+<script src="js/config.js"></script><script src="js/seed.js"></script><script src="js/store.js"></script><script src="js/app.js"></script>
+</body></html>

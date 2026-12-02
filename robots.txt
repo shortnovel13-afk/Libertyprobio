@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /panier.html
+
+Sitemap: https://www.VOTRE-DOMAINE.com/sitemap.xml
