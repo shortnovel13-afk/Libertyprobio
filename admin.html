@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Administration — LIBERTY PRO-BIO</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<style>
+body{padding-bottom:84px}
+.top{background:var(--g);color:#fff;padding:12px 0}.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.top a,.top button{color:#fff}
+.tabs{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;z-index:40}
+.tabs button{flex:1;border:0;background:none;padding:10px 2px;font-size:.78rem;font-weight:600;color:var(--mut);cursor:pointer}
+.tabs button .i{display:block;font-size:1.4rem}
+.tabs button.on{color:var(--g);background:var(--cream)}
+.stat{text-align:center;padding:18px}.stat b{display:block;font-size:2rem;color:var(--g);font-family:Georgia,serif}
+.pr{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
+.pr .ph{height:56px;font-size:1.6rem;border-radius:10px}.pr img{width:56px;height:56px;object-fit:cover;border-radius:10px}
+.pr .act{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap}.pr .act select{width:auto;flex:1;min-width:140px}
+.big{padding:16px 22px;font-size:1.05rem;width:100%}
+.danger{background:#a83a28}
+dialog{border:0;border-radius:16px;padding:20px;width:min(560px,94vw);max-height:92vh;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+.login{max-width:380px;margin:12vh auto}
+.demo{background:#fff3cd;padding:8px 14px;border-radius:8px;font-size:.85rem;margin-bottom:14px}
+.err{color:#a83a28;font-weight:600}
+.prev{width:120px;height:120px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+</style>
+</head>
+<body data-lang="fr">
+<div id="app"></div>
+<script src="config.js"></script><script src="seed.js"></script><script src="store.js"></script><script src="admin.js"></script>
+</body></html>

@@ -21,7 +21,7 @@
   /* ---------- Structure ---------- */
   const TABS = [["dash", "🏠", "Accueil"], ["prod", "🛍️", "Produits"], ["news", "📰", "Actualités"], ["info", "🏢", "Entreprise"], ["bak", "💾", "Sauvegarde"]];
   function shell() {
-    app.innerHTML = `<div class="top"><div class="wrap"><strong>LIBERTY PRO-BIO · Admin</strong><span><a href="../index.html" target="_blank">Voir le site</a> · <button class="rm" style="color:#fff" id="out">Déconnexion</button></span></div></div>
+    app.innerHTML = `<div class="top"><div class="wrap"><strong>LIBERTY PRO-BIO · Admin</strong><span><a href="index.html" target="_blank">Voir le site</a> · <button class="rm" style="color:#fff" id="out">Déconnexion</button></span></div></div>
       <div class="wrap" style="padding-top:18px" id="view"></div>
       <nav class="tabs">${TABS.map(t => `<button data-t="${t[0]}"><span class="i">${t[1]}</span>${t[2]}</button>`).join("")}</nav><dialog id="dlg"></dialog>`;
     $("#out").onclick = () => { S.auth.logout(); loginView(); };

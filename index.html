@@ -1,35 +1,61 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-title-fr="LIBERTY PRO-BIO — Volailles, poissons et saucisses artisanales" data-title-en="LIBERTY PRO-BIO — Poultry, fish and homemade sausages">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Administration — LIBERTY PRO-BIO</title>
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../css/style.css">
-<style>
-body{padding-bottom:84px}
-.top{background:var(--g);color:#fff;padding:12px 0}.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.top a,.top button{color:#fff}
-.tabs{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;z-index:40}
-.tabs button{flex:1;border:0;background:none;padding:10px 2px;font-size:.78rem;font-weight:600;color:var(--mut);cursor:pointer}
-.tabs button .i{display:block;font-size:1.4rem}
-.tabs button.on{color:var(--g);background:var(--cream)}
-.stat{text-align:center;padding:18px}.stat b{display:block;font-size:2rem;color:var(--g);font-family:Georgia,serif}
-.pr{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
-.pr .ph{height:56px;font-size:1.6rem;border-radius:10px}.pr img{width:56px;height:56px;object-fit:cover;border-radius:10px}
-.pr .act{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap}.pr .act select{width:auto;flex:1;min-width:140px}
-.big{padding:16px 22px;font-size:1.05rem;width:100%}
-.danger{background:#a83a28}
-dialog{border:0;border-radius:16px;padding:20px;width:min(560px,94vw);max-height:92vh;box-shadow:0 20px 60px rgba(0,0,0,.3)}
-dialog::backdrop{background:rgba(0,0,0,.45)}
-.login{max-width:380px;margin:12vh auto}
-.demo{background:#fff3cd;padding:8px 14px;border-radius:8px;font-size:.85rem;margin-bottom:14px}
-.err{color:#a83a28;font-weight:600}
-.prev{width:120px;height:120px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
-</style>
+<title>LIBERTY PRO-BIO — Volailles, poissons et saucisses artisanales</title>
+<meta name="description" content="LIBERTY PRO-BIO : poulets, poissons et saucisses artisanales. Commandez en ligne, livraison ou retrait. De nos élevages à votre table.">
+<meta property="og:title" content="LIBERTY PRO-BIO"><meta property="og:description" content="De nos élevages à votre table."><meta property="og:type" content="website">
+<meta name="theme-color" content="#1f4d36">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"LIBERTY PRO-BIO","description":"Élevage de volailles, pisciculture, vente de poulets, poissons et saucisses artisanales.","slogan":"De nos élevages à votre table"}</script>
 </head>
-<body data-lang="fr">
-<div id="app"></div>
-<script src="../js/config.js"></script><script src="../js/seed.js"></script><script src="../js/store.js"></script><script src="admin.js"></script>
+<body data-page="home" data-lang="fr">
+<div id="hdr"></div>
+
+<div class="hero"><div class="wrap">
+  <div class="tag">LIBERTY PRO-BIO</div>
+  <h1><span class="fr">De nos élevages à votre table.</span><span class="en">From our farms to your table.</span></h1>
+  <p><span class="fr">Découvrez nos volailles, poissons et produits transformés, préparés pour répondre à vos besoins.</span><span class="en">Discover our poultry, fish and processed products, prepared to meet your needs.</span></p>
+  <div class="row"><a class="btn gold" href="produits.html"><span class="fr">Découvrir nos produits</span><span class="en">Discover our products</span></a><a class="btn o" style="color:#fff;border-color:#fff" href="produits.html"><span class="fr">Commander maintenant</span><span class="en">Order now</span></a></div>
+</div></div>
+
+<section><div class="wrap">
+  <div class="grid g3">
+    <a class="card cat" href="produits.html?cat=poulets"><div class="ph poulets">🐔</div><div class="pad"><h3><span class="fr">Nos volailles</span><span class="en">Our poultry</span></h3><p class="mut small"><span class="fr">Vivants, nettoyés, emballés ou fumés.</span><span class="en">Live, cleaned, packed or smoked.</span></p></div></a>
+    <a class="card cat" href="produits.html?cat=poissons"><div class="ph poissons">🐟</div><div class="pad"><h3><span class="fr">Nos poissons</span><span class="en">Our fish</span></h3><p class="mut small"><span class="fr">Vivants, nettoyés ou emballés.</span><span class="en">Live, cleaned or packed.</span></p></div></a>
+    <a class="card cat" href="produits.html?cat=saucisses"><div class="ph saucisses">🌭</div><div class="pad"><h3><span class="fr">Nos saucisses</span><span class="en">Our sausages</span></h3><p class="mut small"><span class="fr">Bœuf, porc ou mixte, fabrication artisanale.</span><span class="en">Beef, pork or mixed, homemade.</span></p></div></a>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap two">
+  <div>
+    <h2><span class="fr">Une entreprise, plusieurs savoir-faire</span><span class="en">One company, several skills</span></h2>
+    <p class="lead"><span class="fr">LIBERTY PRO-BIO élève des volailles, pratique la pisciculture, commercialise ses poulets et ses poissons, et fabrique des saucisses artisanales de bœuf et de porc.</span><span class="en">LIBERTY PRO-BIO raises poultry, farms fish, sells its chickens and fish, and makes homemade beef and pork sausages.</span></p>
+    <a class="btn o" href="a-propos.html"><span class="fr">En savoir plus</span><span class="en">Learn more</span></a>
+  </div>
+  <div class="grid" style="grid-template-columns:1fr 1fr">
+    <div class="card adv"><div class="i">🧺</div><strong><span class="fr">Plusieurs catégories</span><span class="en">Several categories</span></strong></div>
+    <div class="card adv"><div class="i">📱</div><strong><span class="fr">Commande simple</span><span class="en">Easy ordering</span></strong></div>
+    <div class="card adv"><div class="i">🚚</div><strong><span class="fr">Livraison selon zones</span><span class="en">Delivery in some areas</span></strong></div>
+    <div class="card adv"><div class="i">🏪</div><strong><span class="fr">Retrait possible</span><span class="en">Pick-up available</span></strong></div>
+  </div>
+</div></section>
+
+<section id="newsSec"><div class="wrap"><h2><span class="fr">Actualités</span><span class="en">News</span></h2><div class="grid g3" id="news"></div></div></section>
+
+<section><div class="wrap"><div class="band">
+  <div><h3><span class="fr">Restaurants, hôtels, revendeurs</span><span class="en">Restaurants, hotels, resellers</span></h3><span class="fr">Besoin d'approvisionnements réguliers ? Demandez un devis.</span><span class="en">Need regular supplies? Request a quote.</span></div>
+  <a class="btn gold" href="professionnels.html"><span class="fr">Espace professionnels</span><span class="en">Professionals area</span></a>
+</div></div></section>
+
+<section class="center"><div class="wrap">
+  <h2><span class="fr">Vous avez trouvé ce que vous recherchez ?</span><span class="en">Found what you were looking for?</span></h2>
+  <p class="lead"><span class="fr">Passez votre commande dès maintenant.</span><span class="en">Place your order now.</span></p>
+  <a class="btn" href="produits.html"><span class="fr">Voir le catalogue</span><span class="en">View catalogue</span></a>
+</div></section>
+
+<div id="ftr"></div>
+<script src="config.js"></script><script src="seed.js"></script><script src="store.js"></script><script src="app.js"></script>
 </body></html>
